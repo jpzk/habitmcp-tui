@@ -4,7 +4,7 @@
 
 A beautiful terminal-based habit tracking application built with [Bubble Tea](https://github.com/charmbracelet/bubbletea).
 
-This TUI works with the backend/API of [habitmcp.com](https://habitmcp.com). The cool part is that HabitMCP has an MCP server, so you can use your habit data with Claude or your favourite agent framework to build your own AI health coach.
+This TUI works with the backend/API of [habitmcp.com](https://habitmcp.com). The cool part is that HabitMCP has an MCP server, so you can use your habit data with Claude or your favourite agent framework to build your own AI health coach. HabitMCP allows import and export of your data, and the service is completely free.
 
 ## Features
 
